@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <section class="detail-produk-section">
+    <div class="container-detail"> 
+        <div class="galeri-foto" data-aos="fade-right">
+            <img src="../Asset/Asset2-daging.jpeg" alt="Iga Bakar Premium UD. Fauzi" class="foto-utama">
+        </div>
+        <div class="detail-info" data-aos="fade-left">
+            <h1 class="nama-produk">Daging Sapi(Frozen)</h1>            
+            <div class="meta-produk">
+                <div class="rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                    <span>(4.8 dari 5)</span>
+                </div>
+                <span class="stok-status">Stok Tersedia: <strong>15 Pcs</strong></span>
+            </div>
+
+            <h2 class="harga-produk">Rp 120.000 <span class="per-unit">/ KG</span></h2>
+
+            <p class="deskripsi-singkat">
+                Potongan iga sapi pilihan dengan daging tebal dan sedikit lemak. Diproses dengan teknologi blast freezing untuk menjaga kesegaran, tekstur empuk, dan rasa alami daging. Cocok untuk dibakar, disup, atau dipanggang.
+            </p>
+            <ul class="fitur-produk">
+                <li><i class="fas fa-check-circle"></i> 100% Halal</li>
+                <li><i class="fas fa-snowflake"></i> Tanpa Pengawet</li>
+                <li><i class="fas fa-shield-alt"></i> Vacuum Sealed Packaging</li>
+            </ul>
+
+            <div class="tombol-aksi">
+                <a href="../log/login.html" class="btn btn-keranjang"><i class="fas fa-cart-plus"></i> Tambah ke Keranjang</a>
+                <a href="https://wa.me/089525886723" class="btn btn-wa-order"><i class="fab fa-whatsapp"></i> Order via WhatsApp</a>
+            </div>
+        </div>
+    </div>
+</section>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // 1. Inisialisasi Animasi AOS
+        AOS.init({
+            duration: 800, // Kecepatan animasi
+            offset: 100,   // Jarak trigger sebelum elemen terlihat
+            once: true     // Animasi hanya jalan sekali
+        });
+
+        // 2. Script untuk Mobile Hamburger Menu
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navLinks = document.getElementById('nav-links');
+        const navItems = document.querySelectorAll('.navbar-links li a');
+
+        // Buka tutup menu saat ikon diklik
+        mobileMenu.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            // Ubah ikon burger ke X (opsional)
+            const icon = mobileMenu.querySelector('i');
+            if(navLinks.classList.contains('active')){
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        // Tutup menu otomatis setelah klik salah satu link (khusus mobile)
+        navItems.forEach(item => {
+            item.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileMenu.querySelector('i').classList.remove('fa-times');
+                mobileMenu.querySelector('i').classList.add('fa-bars');
+            });
+        });
+    </script>
+</body>
+</html>

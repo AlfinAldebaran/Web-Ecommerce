@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keranjang Belanja - UD Fauzi Meat Shop</title>
+    <style>
+        :root {
+            --navy: #1d263b;
+            --pink: #f1c0cb;
+            --light-bg: #fafafa;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--light-bg);
+            color: var(--navy);
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Navbar Sederhana */
+        header {
+            background-color: var(--navy);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        .logo { font-weight: bold; border: 1px solid white; padding: 5px 10px; }
+
+        /* Container Utama */
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            border-left: 6px solid var(--pink);
+            padding-left: 15px;
+            margin-bottom: 30px;
+        }
+
+        .cart-wrapper {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        /* List Produk */
+        .cart-items { flex: 2; min-width: 300px; }
+
+        .cart-item {
+            background: var(--white);
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .item-img {
+            width: 80px; height: 80px;
+            background: #eee;
+            border-radius: 8px;
+            margin-right: 20px;
+        }
+
+        .item-details { flex-grow: 1; }
+        .item-name { font-weight: bold; font-size: 1.1rem; display: block; }
+        .item-meta { color: #777; font-size: 0.9rem; }
+
+        .qty-input {
+            display: flex;
+            align-items: center;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin: 0 20px;
+        }
+
+        .qty-input button {
+            background: none; border: none;
+            padding: 5px 12px; cursor: pointer; font-weight: bold;
+        }
+
+        .item-price { font-weight: bold; min-width: 100px; text-align: right; }
+
+        /* Ringkasan Belanja */
+        .summary {
+            flex: 1;
+            min-width: 300px;
+            background: var(--white);
+            padding: 25px;
+            border-radius: 12px;
+            height: fit-content;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+
+        .total {
+            border-top: 2px solid var(--light-bg);
+            padding-top: 15px;
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+
+        .btn-checkout {
+            background-color: var(--pink);
+            color: var(--navy);
+            width: 100%;
+            border: none;
+            padding: 15px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .btn-checkout:hover { opacity: 0.8; }
+
+        .remove-btn {
+            color: #ff4d4d;
+            background: none; border: none;
+            cursor: pointer; font-size: 0.8rem;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">SUPPLIER DAGING</div>
+</header>
+
+<div class="container">
+    <h1>Keranjang Belanja</h1>
+
+    <div class="cart-wrapper">
+        <div class="cart-items">
+            <div class="cart-item">
+                <div class="item-img"></div>
+                <div class="item-details">
+                    <span class="item-name">Wagyu Ribeye MB 5+</span>
+                    <span class="item-meta">Potongan 200g</span>
+                    <button class="remove-btn">Hapus</button>
+                </div>
+                <div class="qty-input">
+                    <button>-</button>
+                    <span>2</span>
+                    <button>+</button>
+                </div>
+                <div class="item-price">Rp 300.000</div>
+            </div>
+
+            <div class="cart-item">
+                <div class="item-img"></div>
+                <div class="item-details">
+                    <span class="item-name">Daging Giling Premium</span>
+                    <span class="item-meta">Kemasan 500g</span>
+                    <button class="remove-btn">Hapus</button>
+                </div>
+                <div class="qty-input">
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+                </div>
+                <div class="item-price">Rp 65.000</div>
+            </div>
+        </div>
+
+        <div class="summary">
+            <h3>Ringkasan Belanja</h3>
+            <div class="summary-row">
+                <span>Subtotal (3 Barang)</span>
+                <span>Rp 365.000</span>
+            </div>
+            <div class="summary-row">
+                <span>Ongkos Kirim</span>
+                <span style="color: green;">Gratis</span>
+            </div>
+            <div class="summary-row total">
+                <span>Total Harga</span>
+                <span>Rp 365.000</span>
+            </div>
+            <button class="btn-checkout">CHECKOUT SEKARANG</button>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
