@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart UD Fauzi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style/style.css" />
+    <link rel="stylesheet" href="../style/style.css">
+  </head>
+
+  <body>
+    <section class="cart-page">
+      <div class="cart-navbar">
+        <a href="index.php" class="back-btn">
+          <i class="fas fa-arrow-left"></i>
+        </a>
+
+        <h1>Shopping Cart</h1>
+      </div>
+
+      <div class="cart-container">
+        <div class="cart-items">
+          <div class="cart-item">
+            <div class="cart-item-image">
+              <img src="Asset/Asset3-Iga Shotribs.jpeg" alt="Iga" />
+            </div>
+
+            <div class="cart-item-detail">
+              <h2>Iga Shotribs</h2>
+
+              <p class="price">Rp 120.000</p>
+
+              <div class="qty-wrapper">
+                <button class="qty-btn">-</button>
+
+                <span>2</span>
+
+                <button class="qty-btn">+</button>
+              </div>
+            </div>
+
+            <div class="cart-item-action">
+              <h3>Rp 240.000</h3>
+
+              <button class="delete-cart">
+                <i class="fas fa-trash"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="cart-item">
+            <div class="cart-item-image">
+              <img src="Asset/Asset2-daging.jpeg" alt="Daging" />
+            </div>
+
+            <div class="cart-item-detail">
+              <h2>Daging Sapi</h2>
+
+              <p class="price">Rp 100.000</p>
+
+              <div class="qty-wrapper">
+                <button class="qty-btn">-</button>
+
+                <span>1</span>
+
+                <button class="qty-btn">+</button>
+              </div>
+            </div>
+
+            <div class="cart-item-action">
+              <h3>Rp 100.000</h3>
+
+              <button class="delete-cart">
+                <i class="fas fa-trash"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cart-summary">
+          <h2>Ringkasan</h2>
+
+          <div class="summary-row">
+            <span>Total Item</span>
+            <strong>3</strong>
+          </div>
+
+          <div class="summary-row">
+            <span>Total Harga</span>
+            <strong>Rp 340.000</strong>
+          </div>
+
+          <button class="checkout-cart-btn">
+            <i class="fab fa-whatsapp"></i>
+            Checkout WhatsApp
+          </button>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
